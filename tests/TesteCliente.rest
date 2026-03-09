@@ -1,0 +1,12 @@
+### Listar todos os clientes
+GET http://127.0.0.1:8000/cliente/ HTTP/1.1
+
+### Adicionar novo Cliente
+POST http://127.0.0.1:8000/cliente/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "nome": "Cliente de Teste",
+    "cpf": "99988877766",
+    "telefone": "49888887777"
+}

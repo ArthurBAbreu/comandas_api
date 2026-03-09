@@ -1,0 +1,15 @@
+### Listar todos
+GET http://127.0.0.1:8000/funcionario/ HTTP/1.1
+
+### Adicionar novo (Troque pelo seu nome para o print!)
+POST http://127.0.0.1:8000/funcionario/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "nome": "Seu Nome Completo",
+    "matricula": "12345",
+    "cpf": "12345678901",
+    "telefone": "4999999999",
+    "grupo": 1,
+    "senha": "123"
+}
